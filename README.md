@@ -14,6 +14,8 @@ service and no telemetry. The same file opens in KeePass, KeePassXC and other KD
 > independent security review. Keep backups of any vault you care about, and read
 > [Security](#security) before trusting it with real passwords.
 
+![An entry in the demo vault: password strength, tags, attachment and Auto-Type](docs/screenshots/entry.png)
+
 ## Features
 
 **Vaults and compatibility**
@@ -43,6 +45,18 @@ service and no telemetry. The same file opens in KeePass, KeePassXC and other KD
 - A searchable Help panel (⌘?) listing every shortcut.
 
 A full comparison with KeePass, menu by menu, is in [FEATURES.md](FEATURES.md).
+
+## Screenshots
+
+All taken with the [demo vault](#try-the-demo-vault); every name and password in it is invented.
+
+| Table view | Entry history and custom fields |
+|---|---|
+| ![Table view of the whole vault](docs/screenshots/table.png) | ![Custom fields and previous versions of an entry](docs/screenshots/history.png) |
+| **Help search (⌘?)** | **Database settings** (the demo uses deliberately light key derivation) |
+| ![Searchable Help panel](docs/screenshots/help.png) | ![Cipher and key derivation settings](docs/screenshots/database-settings.png) |
+| **Welcome** | **Locked** |
+| ![Welcome screen](docs/screenshots/welcome.png) | ![Locked vault screen](docs/screenshots/locked.png) |
 
 ## Install
 
@@ -132,7 +146,7 @@ in [CLAUDE.md](CLAUDE.md).
 | `Sources/SelfCheck` | A plain command-line test runner (`swift run SelfCheck`), used instead of XCTest so it works with only the Command Line Tools. |
 | `Sources/CArgon2Ref` | The reference Argon2 implementation (CC0 / Apache-2.0), vendored unchanged. |
 | `FEATURES.md` | Feature-by-feature comparison with KeePass. |
-| `docs/` | The KeePass menu tree used for that comparison. |
+| `docs/` | The demo vault, screenshots, and the KeePass menu tree used for that comparison. |
 
 ## Releases
 
