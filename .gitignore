@@ -7,3 +7,6 @@ Screenshot*.png
 # Never commit vaults or exports (exports are plaintext passwords)
 *.kdbx
 *.csv
+
+# ...except the demo vault, whose data is entirely invented (password: demo)
+!docs/demo/Demo.kdbx

@@ -29,6 +29,12 @@ let package = Package(
             dependencies: ["KdbxKit"],
             path: "Sources/PasswordManagerApp"
         ),
+        // Writes the demo vault in docs/demo (`swift run DemoVault`).
+        .executableTarget(
+            name: "DemoVault",
+            dependencies: ["KdbxKit"],
+            path: "Sources/DemoVault"
+        ),
         .executableTarget(
             name: "SelfCheck",
             dependencies: ["KdbxKit"],

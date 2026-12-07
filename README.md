@@ -85,6 +85,13 @@ swift run SelfCheck
 | ⇧⌘N | New folder |
 | ⌘? | Help (search all shortcuts and how-tos) |
 
+### Try the demo vault
+
+`docs/demo/Demo.kdbx` is a sample vault full of invented data (folders, weak and reused passwords,
+history, attachments, tags, expired entries, a recycle bin). Open it with **File → Open Vault…**;
+the master password is `demo`. It opens in KeePass and KeePassXC too. Regenerate it with
+`swift run DemoVault`.
+
 ### Moving from the macOS Passwords app
 
 In Passwords choose **File → Export All Passwords…**, then in NPasswordManager choose
@@ -121,6 +128,7 @@ in [CLAUDE.md](CLAUDE.md).
 |---|---|
 | `Sources/KdbxKit` | The KDBX library: file format, crypto, entries and folders, history, Auto-Type parsing and matching. No UI. |
 | `Sources/PasswordManagerApp` | The SwiftUI macOS app. |
+| `Sources/DemoVault` | A small tool that writes the demo vault in `docs/demo/` (`swift run DemoVault`). |
 | `Sources/SelfCheck` | A plain command-line test runner (`swift run SelfCheck`), used instead of XCTest so it works with only the Command Line Tools. |
 | `Sources/CArgon2Ref` | The reference Argon2 implementation (CC0 / Apache-2.0), vendored unchanged. |
 | `FEATURES.md` | Feature-by-feature comparison with KeePass. |
