@@ -1,0 +1,9 @@
+.build/
+PasswordManager.app/
+NPasswordManager.app/
+.DS_Store
+Screenshot*.png
+
+# Never commit vaults or exports (exports are plaintext passwords)
+*.kdbx
+*.csv

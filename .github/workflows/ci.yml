@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Toolchain
+        run: |
+          swift --version
+          sw_vers
+
+      - name: Build the app
+        run: swift build -c release --product PasswordManagerApp
+
+      - name: Run the self-checks
+        run: swift run SelfCheck
+
+      - name: Package the app bundle
+        run: ./build_app.sh

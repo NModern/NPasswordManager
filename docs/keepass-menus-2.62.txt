@@ -1,0 +1,241 @@
+KeePass 2.62 menu tree, extracted from KeePass/Forms/MainForm.Designer.cs in the official source zip.
+Shortcuts are in [brackets]. <> = text KeePass fills in at runtime (Edit Entry, Duplicate Entry,
+Delete Entry, Copy Password, Move to Top/Up/Down/Bottom, Print/Export selected entries).
+Used for the audit in FEATURES.md.
+
+=== MAIN MENU ===
+File
+  New...
+  Open
+    Open File...
+    Open URL...
+    ---
+    Find Files...
+    Find Files (In Folder)...
+  Open Recent
+    <>
+  Close
+  ---
+  Save
+  Save As
+    Save to File...
+    Save to URL...
+    ---
+    Save Copy to File...
+  ---
+  Database Settings...
+  Change Master Key...
+  ---
+  Print
+    Print...
+    ---
+    Print Emergency Sheet...
+    Print Key File Backup...
+  ---
+  Import...
+  Export...
+  Synchronize
+    Synchronize with File...
+    Synchronize with URL...
+    ---
+    Recent Files
+      <>
+  ---
+  Lock Workspace
+  Exit
+Group
+  Add Group...
+  Edit Group...
+  Duplicate Group...
+  Delete Group
+  Empty Recycle Bin
+  ---
+  Rearrange
+    Move Group to Top
+    Move Group One Up
+    Move Group One Down
+    Move Group to Bottom
+    ---
+    <>
+    ---
+    Sort Direct Subgroups
+    Sort Recursively
+    ---
+    Expand Recursively
+    Collapse Recursively
+  Data Exchange
+    Copy Group (Encrypted)
+    Copy Group (Unencrypted)
+    Paste Group
+    ---
+    Print Group...
+    Export Group...
+Entry
+  Copy User Name
+  <>
+  URL(s)
+    Open
+    Copy
+  Other Data
+  Attachments
+  ---
+  Perform Auto-Type
+  Perform Auto-Type
+  ---
+  Add Entry...
+  <>
+  <>
+    Icon...
+    Color
+      Standard
+      ---
+      Light Red
+      Light Green
+      Light Blue
+      Light Yellow
+      ---
+      Custom Color...
+    ---
+    Add Tag
+      New Tag...
+    Remove Tag
+    ---
+    Expires: Now
+    Expires: Never
+    ---
+    OTP Generator Settings...
+  <>
+  <>
+  ---
+  Select All
+  ---
+  Rearrange
+    <>
+    <>
+    <>
+    <>
+    ---
+    Move to Group
+    <>
+  Compare
+    Compare Entries...
+    ---
+    Mark Entry for Comparison
+    Compare Entry with Marked Entry...
+  Data Exchange
+    <>
+    <>
+    <>
+    ---
+    <>
+    <>
+Find
+  Find...
+  Find in Selected Group...
+  Search Profiles
+  ---
+  Tag
+  ---
+  All
+  Selected Entry's Group
+  ---
+  Expired
+  Expiring In
+    1 Day
+    2 Days
+    3 Days
+    1 Week
+    2 Weeks
+    1 Month
+    2 Months
+    ---
+    Future
+  ---
+  Last Modified Entries...
+  History...
+  Large Entries...
+  ---
+  Duplicate Passwords...
+  Similar Passwords (Pairs)...
+  Similar Passwords (Clusters)...
+  Password Quality...
+View
+  Change Language...
+  ---
+  Show Toolbar
+  Show Details View
+  Window Layout
+    Stacked
+    Side by Side
+  ---
+  Always on Top
+  ---
+  Configure Columns...
+  Sort By
+  TAN View Options
+    Use Simple List View for TAN-Only Groups
+    Show TAN Indices in Entry Titles
+  Grouping in Entry List
+  ---
+  Show Entries of Subgroups
+Tools
+  Generate Password...
+  Generate Password List...
+  ---
+  TAN Wizard...
+  Database Tools
+    Database Maintenance...
+    ---
+    Delete Duplicate Entries
+    Delete Empty Groups
+    Delete Unused Custom Icons
+    ---
+    XML Replace...
+  Advanced Tools
+    Recreate Key File From Printed Backup...
+    ---
+    Enforce Options...
+  ---
+  Triggers...
+  Plugins...
+  ---
+  Options...
+Help
+  Help Contents
+  ---
+  KeePass Website
+  Donate...
+  ---
+  Check for Updates
+  ---
+  About KeePass
+
+=== ENTRY LIST CONTEXT MENU ===
+<URL(s)>
+<OtherData>
+<Attachments>
+---
+<AutoTypeAdv>
+---
+<EditQuick>
+  <AddTag>
+  <RemoveTag>
+---
+<Rearrange>
+  <MoveToGroup>
+
+=== GROUP CONTEXT MENU ===
+Find in This Group...
+Search Profiles
+
+=== TRAY MENU ===
+Tray / Untray
+---
+Generate Password...
+---
+Options...
+---
+Cancel
+<>
+Exit
+
